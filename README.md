@@ -64,6 +64,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Ko-fi](https://ko-fi.com) – Free membership, shop, and donation platform.
 - [Buy Me a Coffee](https://www.buymeacoffee.com/) – Quick donation platform with membership options.
 - [Liberapay](https://liberapay.com/) – Recurring donations platform for open-source and nonprofit work.
+- [Prosper Social](https://prosper-social.com/) – Creator platform with paid subscriptions, tips, newsletters, articles, and podcasts.
 
 ## Related Awesome Lists
 
